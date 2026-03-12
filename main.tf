@@ -14,5 +14,5 @@ resource "aws_instance" "one" {
 }
 
 variable "instance_names" {
-  default = ["jenkins-server", "tomcat-1", "tomcat-2", "grafana-server"]
+  default = ["jenkins-server", "tomcat-1", "tomcat-2", "monitoring-server"]
 }
